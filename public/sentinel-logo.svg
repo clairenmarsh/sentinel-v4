@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="none">
+  <!-- Shield body -->
+  <path d="M256 28L60 132v148c0 116.5 83.5 225.1 196 252 112.5-26.9 196-135.5 196-252V132L256 28z" fill="#0D1117" stroke="#FF4A07" stroke-width="20"/>
+  <!-- Inner eye shape -->
+  <ellipse cx="256" cy="260" rx="120" ry="72" fill="none" stroke="#FF4A07" stroke-width="12"/>
+  <!-- Pupil -->
+  <circle cx="256" cy="260" r="36" fill="#FF4A07"/>
+  <!-- Scanning line -->
+  <line x1="256" y1="148" x2="256" y2="372" stroke="#FF4A07" stroke-width="4" stroke-dasharray="8 6" opacity="0.5"/>
+  <!-- Top accent notch -->
+  <path d="M256 28L220 56h72L256 28z" fill="#FF4A07"/>
+</svg>
